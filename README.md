@@ -1,3 +1,5 @@
+
+
 # WindowsGSM.FabricMC
 🧩 WindowsGSM plugin for supporting Minecraft: Fabric Servers
 
@@ -8,6 +10,8 @@
 1. Download the [latest](https://github.com/chromamods/WindowsGSM.FabricMC/releases/latest) release
 1. Move the **FabricMC.cs** folder to **plugins** folder
 1. Click **[RELOAD PLUGINS]** button or restart WindowsGSM
+
+When installing a server, you will be prompted to agree to the Minecraft EULA.
 
 ## Notes
 
